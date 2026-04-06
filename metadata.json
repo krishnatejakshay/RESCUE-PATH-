@@ -1,0 +1,5 @@
+{
+  "name": "Rescue Path Planner",
+  "description": "Disaster management system for rescue path optimization using A* and BFS algorithms.",
+  "requestFramePermissions": []
+}
